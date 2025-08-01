@@ -1,0 +1,11 @@
+.full-width {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.no-data {
+  background-color: #e0f7fa;
+  padding: 10px;
+  text-align: center;
+  color: #00796b;
+}

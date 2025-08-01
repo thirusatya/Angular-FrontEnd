@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47713D86-70B3-483C-8D20-68DFED5A99CE}|ContactUs Code\\ContactUs Code.csproj|e:\\thirumalesh\\contact us workshop\\contactus code\\contactus code\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47713D86-70B3-483C-8D20-68DFED5A99CE}|ContactUs Code\\ContactUs Code.csproj|solutionrelative:contactus code\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47713D86-70B3-483C-8D20-68DFED5A99CE}|ContactUs Code\\ContactUs Code.csproj|e:\\thirumalesh\\contact us workshop\\contactus code\\contactus code\\database\\employeerespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47713D86-70B3-483C-8D20-68DFED5A99CE}|ContactUs Code\\ContactUs Code.csproj|solutionrelative:contactus code\\database\\employeerespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47713D86-70B3-483C-8D20-68DFED5A99CE}|ContactUs Code\\ContactUs Code.csproj|e:\\thirumalesh\\contact us workshop\\contactus code\\contactus code\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47713D86-70B3-483C-8D20-68DFED5A99CE}|ContactUs Code\\ContactUs Code.csproj|solutionrelative:contactus code\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47713D86-70B3-483C-8D20-68DFED5A99CE}|ContactUs Code\\ContactUs Code.csproj|e:\\thirumalesh\\contact us workshop\\contactus code\\contactus code\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47713D86-70B3-483C-8D20-68DFED5A99CE}|ContactUs Code\\ContactUs Code.csproj|solutionrelative:contactus code\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{47713D86-70B3-483C-8D20-68DFED5A99CE}|ContactUs Code\\ContactUs Code.csproj|e:\\thirumalesh\\contact us workshop\\contactus code\\contactus code\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{47713D86-70B3-483C-8D20-68DFED5A99CE}|ContactUs Code\\ContactUs Code.csproj|solutionrelative:contactus code\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeRespository.cs",
+              "DocumentMoniker": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\ContactUs Code\\Database\\EmployeeRespository.cs",
+              "RelativeDocumentMoniker": "ContactUs Code\\Database\\EmployeeRespository.cs",
+              "ToolTip": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\ContactUs Code\\Database\\EmployeeRespository.cs",
+              "RelativeToolTip": "ContactUs Code\\Database\\EmployeeRespository.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAIwD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-30T17:15:19.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\ContactUs Code\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "ContactUs Code\\Controllers\\EmployeesController.cs",
+              "ToolTip": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\ContactUs Code\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "ContactUs Code\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T04:12:04.531Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\ContactUs Code\\models\\Employee.cs",
+              "RelativeDocumentMoniker": "ContactUs Code\\models\\Employee.cs",
+              "ToolTip": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\ContactUs Code\\models\\Employee.cs",
+              "RelativeToolTip": "ContactUs Code\\models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T03:06:59.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\ContactUs Code\\appsettings.json",
+              "RelativeDocumentMoniker": "ContactUs Code\\appsettings.json",
+              "ToolTip": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\ContactUs Code\\appsettings.json",
+              "RelativeToolTip": "ContactUs Code\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-29T03:19:31.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\ContactUs Code\\Program.cs",
+              "RelativeDocumentMoniker": "ContactUs Code\\Program.cs",
+              "ToolTip": "E:\\Thirumalesh\\Contact Us Workshop\\ContactUs Code\\ContactUs Code\\Program.cs",
+              "RelativeToolTip": "ContactUs Code\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-29T03:44:39.714Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+@ContactUs_Code_HostAddress = http://localhost:5087
+
+GET {{ContactUs_Code_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
